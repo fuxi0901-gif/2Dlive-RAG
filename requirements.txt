@@ -1,0 +1,37 @@
+# ===========================================
+# 动漫数字人口播 + 企业RAG问答系统 - Python 依赖
+# 使用方法：在虚拟环境中执行 pip install -r requirements.txt
+# ===========================================
+
+# --- 后端 Web 框架（第1-4周通用）---
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0
+python-multipart>=0.0.9
+pydantic>=2.6.0
+
+# --- RAG 检索 + 向量数据库（第2周）---
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langchain-text-splitters>=0.2.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# --- LLM API 调用（第2周）---
+openai>=1.30.0
+httpx>=0.27.0
+
+# --- Embedding 本地推理（第2周）---
+# sentence-transformers 会自动拉取 torch，bge-small-zh 通过它加载
+
+# --- 音频处理（第3-4周，TTS 合成 + 口型同步）---
+numpy>=1.26.0
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# --- 配置管理 ---
+python-dotenv>=1.0.0
+
+# --- 开发辅助 ---
+jupyter>=1.0.0
